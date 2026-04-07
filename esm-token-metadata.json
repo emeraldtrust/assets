@@ -1,8 +1,18 @@
 {
   "name": "Esmerium",
   "symbol": "ESM",
-  "description": "Esmerium Protocol — tokenized trade finance on Solana",
+  "description": "Decentralized Trade Finance Ecosystem. Real commodity trades backed by $275M GIA-certified emerald reserve. Built on Solana.",
   "image": "https://raw.githubusercontent.com/emeraldtrust/assets/main/esm-token-logo-512.png",
-  "external_url": "https://esmerium.com",
-  "attributes": []
+  "external_url": "https://esmerium-institutional.vercel.app",
+  "attributes": [
+    {"trait_type": "Network", "value": "Solana"},
+    {"trait_type": "Category", "value": "Trade Finance"},
+    {"trait_type": "Supply", "value": "1,000,000,000"},
+    {"trait_type": "Decimals", "value": "6"},
+    {"trait_type": "Collateral", "value": "$275M GIA Certified Emeralds"}
+  ],
+  "properties": {
+    "files": [{"uri": "https://raw.githubusercontent.com/emeraldtrust/assets/main/esm-token-logo-512.png", "type": "image/png"}],
+    "category": "token"
+  }
 }
