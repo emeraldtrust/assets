@@ -1,16 +1,25 @@
 {
   "name": "Esmerium",
   "symbol": "ESM",
-  "description": "Decentralized Trade Finance Ecosystem. Real commodity trades backed by $275M GIA-certified emerald reserve. Built on Solana.",
+  "description": "ESMERIUM Global Fund — Decentralized Investment Fund. Real commodity trade operations backed by $275M GIA-certified emerald reserve. 990M tokens burned on-chain April 10, 2026. Built on Solana. Operated by SBS Holding Group Inc.",
   "image": "https://raw.githubusercontent.com/emeraldtrust/assets/main/esm-token-logo-512.png",
-  "external_url": "https://esmerium-institutional.vercel.app",
+  "external_url": "https://esmeriumfund-hvykj5je.manus.space",
   "attributes": [
     {"trait_type": "Network", "value": "Solana"},
-    {"trait_type": "Category", "value": "Trade Finance"},
-    {"trait_type": "Supply", "value": "1,000,000,000"},
+    {"trait_type": "Category", "value": "Decentralized Investment Fund"},
+    {"trait_type": "Total Supply", "value": "10,000,000"},
+    {"trait_type": "Burned", "value": "990,000,000"},
     {"trait_type": "Decimals", "value": "6"},
-    {"trait_type": "Collateral", "value": "$275M GIA Certified Emeralds"}
+    {"trait_type": "Collateral", "value": "$275M GIA Certified Emeralds"},
+    {"trait_type": "GIA ID", "value": "1000028335"},
+    {"trait_type": "Operator", "value": "SBS Holding Group Inc"},
+    {"trait_type": "Registration", "value": "El Salvador"}
   ],
+  "extensions": {
+    "website": "https://esmeriumfund-hvykj5je.manus.space",
+    "telegram": "https://t.me/Esmerium",
+    "twitter": "https://x.com/ESMERIUMTOKEN"
+  },
   "properties": {
     "files": [{"uri": "https://raw.githubusercontent.com/emeraldtrust/assets/main/esm-token-logo-512.png", "type": "image/png"}],
     "category": "token"
